@@ -1,0 +1,24 @@
+{
+  "name": "CET-4 核心词汇 A",
+  "description": "大学英语四级高频核心词（示例词库，A 字头）",
+  "cards": [
+    {"word": "abandon", "phonetic": "/əˈbændən/", "definition": "v. 放弃，抛弃", "example": "He decided to abandon the plan.", "tags": ["动词"]},
+    {"word": "absorb", "phonetic": "/əbˈzɔːrb/", "definition": "v. 吸收；使专心", "example": "Plants absorb water through their roots.", "tags": ["动词"]},
+    {"word": "academic", "phonetic": "/ˌækəˈdemɪk/", "definition": "adj. 学术的；n. 大学教师", "example": "His academic performance improved greatly.", "tags": ["形容词"]},
+    {"word": "accelerate", "phonetic": "/əkˈseləreɪt/", "definition": "v. 加速，促进", "example": "The car began to accelerate.", "tags": ["动词"]},
+    {"word": "access", "phonetic": "/ˈækses/", "definition": "n. 通道；使用权 v. 访问", "example": "Students have free access to the library.", "tags": ["名词"]},
+    {"word": "accompany", "phonetic": "/əˈkʌmpəni/", "definition": "v. 陪伴，伴随", "example": "She accompanied me to the hospital.", "tags": ["动词"]},
+    {"word": "accomplish", "phonetic": "/əˈkʌmplɪʃ/", "definition": "v. 完成，实现", "example": "We accomplished the task ahead of time.", "tags": ["动词"]},
+    {"word": "account", "phonetic": "/əˈkaʊnt/", "definition": "n. 账户；描述；解释", "example": "I opened a bank account yesterday.", "tags": ["名词"]},
+    {"word": "accurate", "phonetic": "/ˈækjərət/", "definition": "adj. 准确的，精确的", "example": "The report is accurate and detailed.", "tags": ["形容词"]},
+    {"word": "achieve", "phonetic": "/əˈtʃiːv/", "definition": "v. 达到，实现", "example": "You can achieve your goals step by step.", "tags": ["动词"]},
+    {"word": "acquire", "phonetic": "/əˈkwaɪər/", "definition": "v. 获得，习得", "example": "She acquired basic English skills quickly.", "tags": ["动词"]},
+    {"word": "adapt", "phonetic": "/əˈdæpt/", "definition": "v. 适应；改编", "example": "He adapted to the new environment fast.", "tags": ["动词"]},
+    {"word": "adequate", "phonetic": "/ˈædɪkwət/", "definition": "adj. 充足的，足够的", "example": "Make sure you get adequate sleep.", "tags": ["形容词"]},
+    {"word": "adjust", "phonetic": "/əˈdʒʌst/", "definition": "v. 调整，调节", "example": "Please adjust your seat before takeoff.", "tags": ["动词"]},
+    {"word": "admire", "phonetic": "/ədˈmaɪər/", "definition": "v. 钦佩，欣赏", "example": "I admire her courage and honesty.", "tags": ["动词"]},
+    {"word": "admit", "phonetic": "/ədˈmɪt/", "definition": "v. 承认；准许进入", "example": "He admitted his mistake at once.", "tags": ["动词"]},
+    {"word": "adopt", "phonetic": "/əˈdɒpt/", "definition": "v. 采用；收养", "example": "They adopted a new teaching method.", "tags": ["动词"]},
+    {"word": "advocate", "phonetic": "/ˈædvəkeɪt/", "definition": "v. 提倡 n. 拥护者", "example": "Experts advocate a balanced diet.", "tags": ["动词"]}
+  ]
+}

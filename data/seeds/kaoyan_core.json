@@ -1,0 +1,22 @@
+{
+  "name": "考研核心词汇 A",
+  "description": "考研英语高频核心词（示例词库，A 字头）",
+  "cards": [
+    {"word": "ambiguous", "phonetic": "/æmˈbɪɡjuəs/", "definition": "adj. 模棱两可的，含糊不清的", "example": "His answer was deliberately ambiguous.", "tags": ["形容词"]},
+    {"word": "ambitious", "phonetic": "/æmˈbɪʃəs/", "definition": "adj. 有雄心的，野心勃勃的", "example": "She is ambitious and hard-working.", "tags": ["形容词"]},
+    {"word": "analogy", "phonetic": "/əˈnælədʒi/", "definition": "n. 类比，类推", "example": "The teacher drew an analogy between the heart and a pump.", "tags": ["名词"]},
+    {"word": "anticipate", "phonetic": "/ænˈtɪsɪpeɪt/", "definition": "v. 预期，预料", "example": "We anticipate strong demand next quarter.", "tags": ["动词"]},
+    {"word": "arbitrary", "phonetic": "/ˈɑːbɪtrəri/", "definition": "adj. 任意的，武断的", "example": "The rule seems completely arbitrary.", "tags": ["形容词"]},
+    {"word": "articulate", "phonetic": "/ɑːˈtɪkjuleɪt/", "definition": "v. 清晰表达 adj. 口齿清楚的", "example": "She articulated her ideas clearly.", "tags": ["动词"]},
+    {"word": "assess", "phonetic": "/əˈses/", "definition": "v. 评估，评定", "example": "Teachers assess students' progress regularly.", "tags": ["动词"]},
+    {"word": "asset", "phonetic": "/ˈæset/", "definition": "n. 资产；有价值的人或物", "example": "Fluency in English is a great asset.", "tags": ["名词"]},
+    {"word": "assign", "phonetic": "/əˈsaɪn/", "definition": "v. 分配，指派", "example": "Each student was assigned a topic.", "tags": ["动词"]},
+    {"word": "assume", "phonetic": "/əˈsuːm/", "definition": "v. 假定；承担", "example": "Let's assume the plan works.", "tags": ["动词"]},
+    {"word": "attribute", "phonetic": "/əˈtrɪbjuːt/", "definition": "v. 把…归因于 n. 属性", "example": "He attributed his success to hard work.", "tags": ["动词"]},
+    {"word": "authentic", "phonetic": "/ɔːˈθentɪk/", "definition": "adj. 真实的，可信的", "example": "The painting was proved authentic.", "tags": ["形容词"]},
+    {"word": "authorize", "phonetic": "/ˈɔːθəraɪz/", "definition": "v. 授权，批准", "example": "The manager authorized the payment.", "tags": ["动词"]},
+    {"word": "autonomous", "phonetic": "/ɔːˈtɒnəməs/", "definition": "adj. 自治的，自主的", "example": "The region became fully autonomous.", "tags": ["形容词"]},
+    {"word": "avail", "phonetic": "/əˈveɪl/", "definition": "v./n. 有用于；效用", "example": "His efforts were of no avail.", "tags": ["动词"]},
+    {"word": "avert", "phonetic": "/əˈvɜːrt/", "definition": "v. 避免，防止", "example": "Quick action averted a crisis.", "tags": ["动词"]}
+  ]
+}
