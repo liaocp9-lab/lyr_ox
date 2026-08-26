@@ -8,6 +8,9 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/liaocp9-lab/lyr_ox/blob/main/LICENSE)
 [![Tests](https://img.shields.io/badge/tests-pytest-orange)](https://github.com/liaocp9-lab/lyr_ox/actions)
 [![Algorithm](https://img.shields.io/badge/algorithm-SM--2-purple)](https://github.com/liaocp9-lab/lyr_ox)
+[![CI](https://github.com/liaocp9-lab/lyr_ox/actions/workflows/test.yml/badge.svg)](https://github.com/liaocp9-lab/lyr_ox/actions)
+[![Lint](https://github.com/liaocp9-lab/lyr_ox/actions/workflows/lint.yml/badge.svg)](https://github.com/liaocp9-lab/lyr_ox/actions)
+[![codecov](https://codecov.io/gh/liaocp9-lab/lyr_ox/graph/badge.svg)](https://codecov.io/gh/liaocp9-lab/lyr_ox)
 
 ---
 

@@ -1,0 +1,36 @@
+# Pre-commit hooks for lyr_ox
+# Install: pip install pre-commit && pre-commit install
+# Run on demand: pre-commit run --all-files
+
+# ⚠️ 用 local 钩子直接调用本机 ruff（你已经 pip 装了），
+#    避免 pre-commit 去 GitHub 拉 ruff-pre-commit 仓库超时。
+#    等以后网络好了可以切回官方 rev: v0.6.9
+
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: python -m ruff check --fix
+        language: system
+        types: [python]
+        require_serial: true
+
+      - id: ruff-format
+        name: ruff format
+        entry: python -m ruff format
+        language: system
+        types: [python]
+        require_serial: true
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-added-large-files
+        args: [--maxkb=512]
+      - id: mixed-line-ending
+        args: [--fix=lf]
