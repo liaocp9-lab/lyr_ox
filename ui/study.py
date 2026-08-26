@@ -119,7 +119,7 @@ def render(service, user):
         st.write(" ".join(f"`{t}`" for t in card.tags))
 
     cols = st.columns(4)
-    for col, (label, rating) in zip(cols, RATING_BUTTONS):
+    for col, (label, rating) in zip(cols, RATING_BUTTONS, strict=True):
         if col.button(label, use_container_width=True):
             spent_ms = int((time.time() - (ss.get("shown_at") or time.time())) * 1000)
             service.submit_answer(user.id, card.id, rating, spent_ms)

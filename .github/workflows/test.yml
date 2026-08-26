@@ -42,10 +42,5 @@ jobs:
           files: ./coverage.xml
           fail_ci_if_error: false
           token: ${{ secrets.CODECOV_TOKEN }}
-
-      - name: Annotate coverage on PRs (Python 3.11 only, to keep comment clean)
-        if: github.event_name == 'pull_request' && matrix.python-version == '3.11'
-        uses: 5monkeys/coverage-action@v2
-        with:
-          files: ./coverage.xml
-          fail_below_threshold: false
+          flags: unittests
+          name: lyr_ox-coverage
