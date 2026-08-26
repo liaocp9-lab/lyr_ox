@@ -39,7 +39,9 @@ def render(service, user):
 
     st.divider()
     st.subheader("上传词库（JSON）")
-    st.caption('格式：{"name": ..., "description": ..., "cards": [{"word", "phonetic", "definition", "example", "tags"}]}')
+    st.caption(
+        '格式：{"name": ..., "description": ..., "cards": [{"word", "phonetic", "definition", "example", "tags"}]}'
+    )
     uploaded = st.file_uploader("选择 JSON 文件", type=["json"])
     if uploaded is not None and st.button("导入上传的文件"):
         try:

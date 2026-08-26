@@ -55,7 +55,9 @@ class StudyService:
     def delete_deck(self, deck_id: str) -> None:
         self.repo.delete_deck(deck_id)
 
-    def start_session(self, user_id: str, deck_id: str, size: int = 20, new_limit: int = 5) -> list[SessionItem]:
+    def start_session(
+        self, user_id: str, deck_id: str, size: int = 20, new_limit: int = 5
+    ) -> list[SessionItem]:
         due = self.repo.due_cards(user_id, deck_id, now_iso(), size)
         fresh: list = []
         remaining = size - len(due)

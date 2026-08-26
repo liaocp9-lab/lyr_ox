@@ -114,7 +114,9 @@ class SQLiteRepository:
 
     def insert_deck(self, deck: Deck) -> None:
         with self._connect() as c:
-            c.execute("INSERT INTO decks VALUES (?, ?, ?, ?)", (deck.id, deck.name, deck.description, now_iso()))
+            c.execute(
+                "INSERT INTO decks VALUES (?, ?, ?, ?)", (deck.id, deck.name, deck.description, now_iso())
+            )
 
     def get_deck(self, deck_id: str) -> Deck | None:
         with self._connect() as c:
@@ -129,7 +131,10 @@ class SQLiteRepository:
         with self._connect() as c:
             c.executemany(
                 "INSERT INTO cards VALUES (?, ?, ?, ?, ?, ?, ?)",
-                [(x.id, x.deck_id, x.word, x.phonetic, x.definition, x.example, ",".join(x.tags)) for x in cards],
+                [
+                    (x.id, x.deck_id, x.word, x.phonetic, x.definition, x.example, ",".join(x.tags))
+                    for x in cards
+                ],
             )
 
     @staticmethod
@@ -249,8 +254,14 @@ class SQLiteRepository:
         with self._connect() as c:
             rows = c.execute(sql, {"u": user_id, "now": now}).fetchall()
         return [
-            DeckInfo(deck=Deck(id=r["id"], name=r["name"], description=r["description"], created_at=r["created_at"]),
-                     total=r["total"], learned=r["learned"], due=r["due"])
+            DeckInfo(
+                deck=Deck(
+                    id=r["id"], name=r["name"], description=r["description"], created_at=r["created_at"]
+                ),
+                total=r["total"],
+                learned=r["learned"],
+                due=r["due"],
+            )
             for r in rows
         ]
 

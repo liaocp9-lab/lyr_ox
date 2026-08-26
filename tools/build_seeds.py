@@ -45,7 +45,13 @@ def parse_entry(entry, tag):
         sc = str(sentences[0].get("sContent") or "").strip()
         if len(sc) <= 220:
             example = sc
-    return {"word": word, "phonetic": f"/{phone}/" if phone else "", "definition": definition, "example": example, "tags": [tag]}
+    return {
+        "word": word,
+        "phonetic": f"/{phone}/" if phone else "",
+        "definition": definition,
+        "example": example,
+        "tags": [tag],
+    }
 
 
 def main():
